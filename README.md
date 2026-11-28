@@ -4,13 +4,17 @@
 
 **End-to-end test automation for an HR management system, with Cypress and TypeScript**
 
-![Cypress](https://img.shields.io/badge/Cypress-17202C?style=flat-square&logo=cypress&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-22-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Mochawesome](docs/images/badge-mochawesome.svg)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+<p align="center">
+<img src="https://img.shields.io/badge/Cypress-F9B7D6?style=flat-square&logo=cypress&logoColor=5B4688" alt="Cypress" />
+<img src="https://img.shields.io/badge/TypeScript-D4B8F5?style=flat-square&logo=typescript&logoColor=5B4688" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Node.js-22-ADBEF7?style=flat-square&labelColor=B8A4E3&logo=nodedotjs&logoColor=5B4688" alt="Node.js 22" />
+<img src="https://img.shields.io/badge/Mochawesome-A8DDF0?style=flat-square" alt="Mochawesome" />
+<img src="https://img.shields.io/badge/GitHub_Actions-FBE3A9?style=flat-square&logo=githubactions&logoColor=5B4688" alt="GitHub Actions" />
+</p>
 
-[![E2E tests](https://github.com/naksu707/hr-management-web-automation-framework/actions/workflows/cypress.yml/badge.svg)](https://github.com/naksu707/hr-management-web-automation-framework/actions/workflows/cypress.yml)
+<p align="center">
+<a href="https://github.com/naksu707/hr-management-web-automation-framework/actions/workflows/cypress.yml"><img src="https://img.shields.io/github/actions/workflow/status/naksu707/hr-management-web-automation-framework/cypress.yml?style=flat-square&label=E2E%20tests&labelColor=B8A4E3&logo=githubactions&logoColor=5B4688" alt="E2E tests" /></a>
+</p>
 
 **[📊 Latest test reports](https://naksu707.github.io/hr-management-web-automation-framework/)** · **[🧪 Test cases](docs/test-cases.md)** · **[🐞 Defects](docs/defects.md)** · **[🧭 Test strategy](docs/test-strategy.md)** · **[🗓️ Test plan](docs/test-plan.md)**
 
